@@ -32,7 +32,7 @@ player.)
 
 ## Slides
 
-
+* [Tuesday](4a.pdf)
 
 ## Exercises: Locality and Performance
 
