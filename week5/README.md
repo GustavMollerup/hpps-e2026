@@ -9,7 +9,7 @@
   - HPPS - OpenMP
   - HPPS - Parallel Speedup and Scalability
 
-* Thursday
+* Thursday (cursorily)
 
   - HPPS - Loop Dependency Analysis
   - HPPS - Loop Transformations
