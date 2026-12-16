@@ -30,6 +30,8 @@
 
 ## Slides
 
+- [Tuesday](5a.pdf)
+
 ## Exercises: parallel programming with OpenMP
 
 One of the nice aspects of being a teacher is that if you find a hobby
